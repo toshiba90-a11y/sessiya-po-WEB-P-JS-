@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    background: rgb(30, 30, 47);
+    color: rgb(255, 255, 255);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.portall-konteyner {
+    width: 100%;
+    max-width: 600px;
+    background: rgb(37, 37, 56);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+.portall-shapka h1 {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: rgb(224, 224, 224);
+}
+.navigatsiya-vkladok {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid rgb(53, 53, 77);
+    padding-bottom: 15px;
+}
+.btn-vkladka {
+    background: rgb(53, 53, 77);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.btn-vkladka:hover {
+    background: rgb(74, 74, 106);
+}
+.btn-vkladka.aktivnaya {
+    background: rgb(13, 110, 253);
+    font-weight: bold;
+}
+.modul-sokrytyy {
+    display: none;
+}
+.aktivnyy-modul {
+    display: block;
+}
+h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.forma-vvoda {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+input, textarea {
+    background: rgb(28, 28, 43);
+    border: 1px solid rgb(53, 53, 77);
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+textarea {
+    resize: vertical;
+    height: 70px;
+}
+.btn-osnovnoy {
+    background: rgb(13, 110, 253);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+.btn-osnovnoy:hover {
+    background: rgb(11, 94, 215);
+}
+.btn-opasno {
+    background: rgb(220, 53, 69);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+.btn-opasno:hover {
+    background: rgb(187, 45, 59);
+}
+.spisok-elementov {
+    list-style: none;
+    max-height: 250px;
+    overflow-y: auto;
+}
+.spisok-elementov li {
+    background: rgb(28, 28, 43);
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+.spisok-elementov li.vypolnena span {
+    text-decoration: line-through;
+    color: rgb(119, 119, 119);
+}
+.setka-kartochek {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 250px;
+    overflow-y: auto;
+}
+.kartochka-zametki {
+    background: rgb(28, 28, 43);
+    padding: 12px;
+    border-radius: 6px;
+    border-left: 4px solid rgb(13, 110, 253);
+}
+.kartochka-zametki h4 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.kartochka-zametki p {
+    font-size: 13px;
+    color: rgb(176, 176, 192);
+}
+.knopka-udaleniya {
+    background: transparent;
+    border: none;
+    color: rgb(220, 53, 69);
+    cursor: pointer;
+    font-weight: bold;
+}

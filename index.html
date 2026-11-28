@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Итоговый проект | Учебный портал</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="portall-konteyner">
+        <header class="portall-shapka">
+            <h1>Учебный портал</h1>
+            <nav class="navigatsiya-vkladok">
+                <button class="btn-vkladka aktivnaya" data-tab="modulZadach">Задачи</button>
+                <button class="btn-vkladka" data-tab="modulZametok">Заметки</button>
+                <button class="btn-vkladka" data-tab="modulStatistiki">Статистика</button>
+            </nav>
+        </header>
+        <main class="portall-kontent">   
+            <section id="modulZadach" class="modul-sokrytyy aktivnyy-modul">
+                <h2>Менеджер задач</h2>
+                <div class="forma-vvoda">
+                    <input type="text" id="vvod Zadachi" placeholder="Новая задача...">
+                    <button id="btnDobavitZadachu" class="btn-osnovnoy">Добавить</button>
+                </div>
+                <ul id="spisokZadach" class="spisok-elementov"></ul>
+            </section>
+            <section id="modulZametok" class="modul-sokrytyy">
+                <h2>Мои заметки</h2>
+                <div class="forma-vvoda">
+                    <input type="text" id="vvodZametkiZagolovok" placeholder="Заголовок заметки...">
+                    <textarea id="vvodZametkiTekst" placeholder="Текст заметки..."></textarea>
+                    <button id="btnDobavitZametku" class="btn-osnovnoy">Сохранить заметку</button>
+                </div>
+                <div id="setkaZametok" class="setka-kartochek"></div>
+            </section>
+            <section id="modulStatistiki" class="modul-sokrytyy">
+                <h2>Статистика и профиль</h2>
+                <div class="statistika-blok">
+                    <p>Всего создано задач: <span id="statVsegoZadach">0</span></p>
+                    <p>Выполнено задач: <span id="statVypolnenoZadach">0</span></p>
+                    <p>Сохранено заметок: <span id="statVsegoZametok">0</span></p>
+                    <button id="btnOchistitVse" class="btn-opasno">Сбросить все данные</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
